@@ -1,0 +1,16 @@
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\bin\Debug\net10.0-windows\Test2_24015243.exe
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\bin\Debug\net10.0-windows\Test2_24015243.deps.json
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\bin\Debug\net10.0-windows\Test2_24015243.runtimeconfig.json
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\bin\Debug\net10.0-windows\Test2_24015243.dll
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\bin\Debug\net10.0-windows\Test2_24015243.pdb
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\obj\Debug\net10.0-windows\Test2_24015243.Form1.resources
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\obj\Debug\net10.0-windows\Test2_24015243.csproj.GenerateResource.cache
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\obj\Debug\net10.0-windows\Test2_24015243.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\obj\Debug\net10.0-windows\Test2_24015243.AssemblyInfoInputs.cache
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\obj\Debug\net10.0-windows\Test2_24015243.AssemblyInfo.cs
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\obj\Debug\net10.0-windows\Test2_24015243.csproj.CoreCompileInputs.cache
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\obj\Debug\net10.0-windows\Test2_24015243.dll
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\obj\Debug\net10.0-windows\refint\Test2_24015243.dll
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\obj\Debug\net10.0-windows\Test2_24015243.pdb
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\obj\Debug\net10.0-windows\Test2_24015243.genruntimeconfig.cache
+C:\Users\iraia\Documents\SoftwareConstruction\Test2_24015243\obj\Debug\net10.0-windows\ref\Test2_24015243.dll

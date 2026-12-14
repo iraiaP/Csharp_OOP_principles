@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|c:\\users\\iraia\\documents\\softwareconstruction\\test2_24015243\\labs\\inclasslab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|solutionrelative:labs\\inclasslab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|c:\\users\\iraia\\documents\\softwareconstruction\\test2_24015243\\labs\\ilabtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|solutionrelative:labs\\ilabtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|c:\\users\\iraia\\documents\\softwareconstruction\\test2_24015243\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C6900D5-4E3D-4D80-8E47-57654B883FF8}|Test2_24015243.csproj|C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1C6900D5-4E3D-4D80-8E47-57654B883FF8}|Test2_24015243.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|c:\\users\\iraia\\documents\\softwareconstruction\\test2_24015243\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|solutionrelative:student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|c:\\users\\iraia\\documents\\softwareconstruction\\test2_24015243\\attendance\\iattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|solutionrelative:attendance\\iattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|c:\\users\\iraia\\documents\\softwareconstruction\\test2_24015243\\studenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|solutionrelative:studenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|c:\\users\\iraia\\documents\\softwareconstruction\\test2_24015243\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{880E0508-C7E4-EFC4-9649-015B9C0CB1BC}|Test2_24015243.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T06:07:23.42Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InClassLab.cs",
+              "DocumentMoniker": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Labs\\InClassLab.cs",
+              "RelativeDocumentMoniker": "Labs\\InClassLab.cs",
+              "ToolTip": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Labs\\InClassLab.cs",
+              "RelativeToolTip": "Labs\\InClassLab.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T02:15:14.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "iLabType.cs",
+              "DocumentMoniker": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Labs\\iLabType.cs",
+              "RelativeDocumentMoniker": "Labs\\iLabType.cs",
+              "ToolTip": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Labs\\iLabType.cs",
+              "RelativeToolTip": "Labs\\iLabType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T02:13:22.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T02:09:31.546Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "iAttendance.cs",
+              "DocumentMoniker": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Attendance\\iAttendance.cs",
+              "RelativeDocumentMoniker": "Attendance\\iAttendance.cs",
+              "ToolTip": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Attendance\\iAttendance.cs",
+              "RelativeToolTip": "Attendance\\iAttendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T06:38:51.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T04:53:24.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Student.cs",
+              "RelativeDocumentMoniker": "Student.cs",
+              "ToolTip": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\Student.cs",
+              "RelativeToolTip": "Student.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T04:57:54.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentType.cs",
+              "DocumentMoniker": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\StudentType.cs",
+              "RelativeDocumentMoniker": "StudentType.cs",
+              "ToolTip": "C:\\Users\\iraia\\Documents\\SoftwareConstruction\\Test2_24015243\\StudentType.cs",
+              "RelativeToolTip": "StudentType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T05:38:26.717Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
